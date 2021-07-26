@@ -15,6 +15,9 @@ Based on the bounding area of all components ("chip rectangle") as well as each 
   * Iterating over each combination of these lines, in order, we create the set of rectangles which the lines define. If a rectangle encloses a component, it is ignored. Else, we create a routing tile
 * Finally, each routing tile registers itself with its neighbours, creating a sparse grid graph. The sparsity arises from the fact that "holes" exist where a component is present.
 
+Below shows the extrusion of component edges to form tiles:
+![](https://i.ibb.co/tBSjLzW/tilegen.png)
+
 Below shows all of the tiles created after placement has been performed. Each tile has been labelled with a unique ID and its bounding box is drawn.
 ![](https://i.ibb.co/6yDXz7M/tiles.png)
 
