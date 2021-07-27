@@ -31,5 +31,6 @@ Below shows a corresponding sprase grid graph representing the network of tiles.
   * All nets are registered to each tile in terms of the direction which they traverse the tile. This increments a counter for each tile for the number of horizontal and vertical routes passing through them. Routes that bend occupy both a horizontal and vertical channel.
 * **Tile expansion**:
   * Tiles are expanded based on the maximum horizontal channel requirement in a row, and maximum vertical channel requirement in a column.
+  * Components are then "re-placed" to reflect the new dimensions of the routing tiles
 
 ## Step 3: Fine grained routing
