@@ -27,8 +27,9 @@ Below shows a corresponding sprase grid graph representing the network of tiles.
 ## Step 2: Coarse grained routing
 * **Find shortest path (A star)**
   * The set of adjacent nodes for each vertex in the grid graph is transformed to its flattened butterfly topology representation. By this, adjacent vertices to a vertex are all vertices in the same row and column of a vertex, with equal cost to each vertex. This essentially allows the algorithm to favor long rectilinear jumps (without modifying the cost function of the algorithm) instead of zig-zagging across the diagonal of vertices which has the smallest manhatten distance from source to sink.
-* **Register routes **
-  * Vertical/horizontal paths
-* **Tile expansion**
+* **Register routes**:
+  * All nets are registered to each tile in terms of the direction which they traverse the tile. This increments a counter for each tile for the number of horizontal and vertical routes passing through them. Routes that bend occupy both a horizontal and vertical channel.
+* **Tile expansion**:
+  * Tiles are expanded based on the maximum horizontal channel requirement in a row, and maximum vertical channel requirement in a column.
 
 ## Step 3: Fine grained routing
